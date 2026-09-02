@@ -64,7 +64,11 @@ data_3d_centered = data_3d - np.mean(data_3d, axis=0)
 
 # 4. Compute the 3x3 covariance matrix and find the eigenvalues/eigenvectors
 cov_matrix = np.cov(data_3d_centered.T)
-eigenvalues, eigenvectors = np.linalg.eig(cov_matrix)
+# cov_matrix is always symmetric, so use eigh (not eig): it guarantees real
+# eigenvalues/eigenvectors and avoids backend-dependent complex128 output
+# (np.linalg.eig uses the general LAPACK solver, which can return spurious
+# zero imaginary parts depending on the BLAS/LAPACK backend, e.g. Accelerate).
+eigenvalues, eigenvectors = np.linalg.eigh(cov_matrix)
 
 # Sort the eigenvalues and corresponding eigenvectors from large to small
 idx = np.argsort(eigenvalues)[::-1]

@@ -72,5 +72,5 @@ plt.show()
 
 # Denormaliseer de voorspellingen om ze te vergelijken met de originele data
 y_pred_denorm = y_pred * std_y + mean_y
-print("Voorspelde hoogtes (denormaliseerd):", y_pred_denorm.flatten())
+print("Voorspelde hoogten (ge-denormaliseerd):", y_pred_denorm.flatten())
 

@@ -1,4 +1,28 @@
-# Polynomail regression with Python
+# Polynome regression with Python
+# Een kleine bekentenis van de auteur:
+# -------------------------------------------------------------
+# In het voorbeeld wordt gebruik gemaakt van een model matrix
+# waarin de rijen de veelterm bevatten.
+# Dit wordt in de wiskunde de "Vandermonde-matrix" genoemd
+# Met hogere orde polynomen wordt het algoritme instabiel 
+# vanwege afrondingsfouten bij de onderstaande 
+# berekening van [XT*X]-1 * XT
+# 
+# Om de uitleg boek helder en beknopt te houden
+# te houden, ben ik in het boek daaraan voorbij gegaan.
+# Door gebruik te maken van een zogenaamde psuedo-inverse 
+# van de niet-vierkante model matrix kan dit handig
+# worden omzeild:
+#
+# H = X*a
+# => [X]-1 * H = [X]-1 * X *a
+# => [X]-1 * H = a
+# in python wordt dit dan:
+
+# A = np.linalg.pinv( X ).dot( hoogten )
+# in plaats van
+# A = np.linalg.inv( XT.dot(X) ).dot( XT.dot( hoogten ) )
+
 
 import numpy as np
 import matplotlib.pyplot as plt
@@ -31,8 +55,7 @@ XT = X.T
 # A = [XT * X]-1 * XT * jaren
 
 # Hierbij is "inv" de inverse van een matrix en "dot" de vermenigvuldiging
-
-A = np.linalg.inv( XT.dot(X) ) . dot( XT.dot( hoogten ) )
+A = np.linalg.inv( XT.dot(X) ).dot( XT.dot( hoogten ) )
 
 print("Berekende co\"effici\"enten")
 print (A)

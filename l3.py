@@ -30,7 +30,7 @@ XT = X.T
 
 # Hierbij is "inv" de inverse van een matrix en "dot" de vermenigvuldiging
 
-A = np.linalg.inv( XT.dot(X) ) . dot( XT.dot( hoogten ) )
+A = np.linalg.inv( XT.dot(X) ).dot( XT.dot( hoogten ) )
 
 print("Berekende coefficienten")
 print (A)
