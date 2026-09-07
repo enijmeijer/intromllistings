@@ -24,5 +24,5 @@ p.set_ylabel( " hoogten " )
 p.scatter ( jaren , hoogten ) # gemeten data ziet er uit als stippen
 
 
-p.plot( jaren , berekende_hoogten) # berekende waarden zien er uit als een lijna
+p.plot( jaren , berekende_hoogten) # berekende waarden zien er uit als een lijn
 plt.show();
