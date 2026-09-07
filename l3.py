@@ -26,7 +26,7 @@ XT = X.T
 # X * A = hoogten
 # [XT * X] * A = XT * hoogten
 # [XT * X]-1 * [XT * X] * A = [XT * X]-1 *  XT * hoogten
-# A = [XT * X]-1 * XT * jaren
+# A = [XT * X]-1 * XT * hoogten
 
 # Hierbij is "inv" de inverse van een matrix en "dot" de vermenigvuldiging
 
@@ -35,11 +35,11 @@ A = np.linalg.inv( XT.dot(X) ).dot( XT.dot( hoogten ) )
 print("Berekende coefficienten")
 print (A)
 
-print("Berekende waarden (hoogten) mbv X*A")
-print( X.dot( A ) )
 
-# calculate the values by the model and the years
+# Bereken de hoogten mbv het model en de coefficienten
 berekende_waarden = X.dot(A)
+print("Berekende waarden (hoogten) mbv X*A")
+print( berekende_waarden )
 
 
 # create a plot
