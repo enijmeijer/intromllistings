@@ -24,7 +24,7 @@ XT = X.T
 # X * A = hoogten
 # [XT * X] * A = XT * hoogten
 # [XT * X]-1 * [XT * X] * A = [XT * X]-1 *  XT * hoogten
-# A = [XT * X]-1 * XT * jaren
+# A = [XT * X]-1 * XT * hoogten
 
 # Hierbij is "inv" de inverse van een matrix en "dot" de vermenigvuldiging
 
