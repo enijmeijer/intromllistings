@@ -1,4 +1,4 @@
-# Calculating R^2
+# Calculating R^2 / Berekenen van R^2
 
 import numpy as np
 

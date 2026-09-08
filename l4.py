@@ -1,4 +1,4 @@
-# Lineair regression with scikit-learn
+# Lineair regression with scikit-learn / Lineaire regressie met scikit-learn
 
 import numpy as np
 import matplotlib.pyplot as plt
@@ -17,12 +17,12 @@ print ( model.coef_ )
 print ( "Berekende waarden " )
 berekende_hoogten = model.predict( jaren )
 
-# create a plot
+# create a plot / maak een grafiek
 fig , p = plt.subplots (1 ,1)
 p.set_xlabel( " jaren " )
 p.set_ylabel( " hoogten " )
-p.scatter ( jaren , hoogten ) # gemeten data ziet er uit als stippen
+p.scatter ( jaren , hoogten ) # gemeten data ziet er uit als stippen / measured data appears as dots
 
 
-p.plot( jaren , berekende_hoogten) # berekende waarden zien er uit als een lijn
+p.plot( jaren , berekende_hoogten) # berekende waarden zien er uit als een lijn / calculated values appear as a line
 plt.show();

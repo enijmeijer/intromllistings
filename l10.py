@@ -1,4 +1,4 @@
-# Evaluating KNN linear regression with python
+# Evaluating KNN linear regression with python / Evalueren van KNN lineaire regressie met python
 
 import numpy as np
 from sklearn.model_selection import train_test_split

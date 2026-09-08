@@ -1,4 +1,4 @@
-# K-nearest neighbour regression, 1 neighbour
+# K-nearest neighbour regression, 1 neighbour / K-nearest neighbour regressie, 1 buur
 
 import numpy as np
 from sklearn.neighbors import KNeighborsRegressor
@@ -6,7 +6,7 @@ years   = np.array([[1] ,[2] ,[3] ,[4] ,[5] ,[6] ,[7] ,[8] ,[9] ,[10]])
 
 heights = np.array([0.5 ,1.6 ,2 ,2.4 ,2.9 ,3.2 ,4 ,4.5 ,5.9 ,6.5])
 
-# use only one neighbour
+# use only one neighbour / gebruik slechts één buur
 clf = KNeighborsRegressor( n_neighbors = 1)
 clf.fit( years , heights )
 
